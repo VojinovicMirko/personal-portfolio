@@ -1,150 +1,729 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mirko Vojinović, software engineer</title>
-<meta name="description" content="Mirko Vojinović, softverski inženjer iz Novog Sada. Iskustvo, obrazovanje, Brave Solutions i kontakt.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f3f6f8;--ink:#12283a;--soft:#4d6374;--line:#cbd7df;--accent:#0b6e78;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1d29;--ink:#e6eef3;--soft:#9fb4c2;--line:#2a4052;--accent:#62c6cc;--on:#0f1d29;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1d29;--ink:#e6eef3;--soft:#9fb4c2;--line:#2a4052;--accent:#62c6cc;--on:#0f1d29;color-scheme:dark}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 "Source Sans 3",system-ui,sans-serif}
-.wrap{max-width:58rem;margin:auto;padding:0 1.25rem}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
-a{color:var(--accent);text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-nav{display:flex;gap:1.5rem;justify-content:flex-end;padding:1.25rem 0;flex-wrap:wrap}
-header{padding:3rem 0 4rem}
-h1{font-size:clamp(3rem,11vw,6.5rem);letter-spacing:-.03em}
-.lead{font-size:1.35rem;max-width:38rem;margin:1.5rem 0 2rem}
-.btn{display:inline-block;background:var(--accent);color:var(--on);padding:.65rem 1.25rem;border-radius:6px;text-decoration:none;font-weight:600;margin-right:1.25rem}
-section{border-top:1px solid var(--line);padding:3rem 0}
-h2{font-size:1.9rem;margin-bottom:2rem}
-.row{display:grid;grid-template-columns:15rem 1fr;gap:.5rem 2rem;margin-bottom:2rem}
-.row:last-child{margin-bottom:0}
-h3{font-size:1.2rem}
-.meta{color:var(--soft);font-size:.95rem}
-#blog .row~.empty{display:none}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);align-items:center;column-gap:1.25rem;row-gap:.25rem}
-.home{display:flex;margin-right:auto}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 5.5rem)!important}
-.hi{display:block;font-size:clamp(1.5rem,4vw,2.25rem);letter-spacing:0;margin-bottom:.75rem}
-ul{padding-left:1.15rem}
-li{margin-bottom:.35rem}
-.intro{max-width:42rem;margin-bottom:2rem}
-[hidden]{display:none!important}
-.row a{text-underline-offset:4px}
-.row a h3{color:var(--accent)}
-.row a+p{margin-top:.5rem}
-article{border-top:1px solid var(--line);padding:2rem 0 3rem;max-width:42rem}
-article h2{margin:1.5rem 0 .25rem;font-size:clamp(2rem,6vw,2.75rem)}
-article p{margin-top:1rem}
-footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--soft)}
-.langs{display:flex;gap:.25rem}
-.langs button{font:600 .9rem "Source Sans 3",system-ui,sans-serif;background:none;color:var(--accent);border:1px solid var(--line);border-radius:4px;padding:.1rem .5rem;cursor:pointer}
-.langs button[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
-.langs button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.photo{float:right;width:14rem;height:auto;border-radius:50%;margin:0 0 1rem 1.5rem}
-@media (max-width:40rem){.photo{float:none;display:block;width:10rem;margin:0 0 1.5rem}.row{grid-template-columns:1fr}header{padding-top:1.5rem}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<nav><a class="home" href="#top" aria-label="Početna / Home" title="Početna / Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5"/></svg></a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#brave">Brave Solutions</a><a href="#skills">Skills</a><a href="#blog">Blog</a><a href="#contact">Contact</a><span class="langs" role="group" aria-label="Language / Jezik"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="sr" aria-pressed="false">RS</button></span></nav>
-<header data-page="home">
-<img class="photo" src="photo.jpg" alt="Mirko Vojinović" width="400" height="400">
-<h1><span class="hi">Hello, I’m</span>Mirko<br>Vojinović</h1>
-<p class="lead">I’m a software engineer in Novi Sad with 5+ years of experience building web and mobile apps, from the interface to the API and the deployment pipeline.</p>
-<a class="btn" href="mailto:mirkovojinovicc@gmail.com">Email me</a><a href="https://www.linkedin.com/in/mirko-vojinovic" target="_blank" rel="noopener">LinkedIn</a>
-</header>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Mirko Vojinović, software engineer</title>
+    <meta
+      name="description"
+      content="Mirko Vojinović, softverski inženjer iz Novog Sada. Iskustvo, obrazovanje, Brave Solutions i kontakt."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f3f6f8;
+        --ink: #12283a;
+        --soft: #4d6374;
+        --line: #cbd7df;
+        --accent: #0b6e78;
+        --on: #fff;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: light;
+      }
 
-<section id="experience" data-page="home"><h2>Experience</h2>
-<div class="row"><div><h3>Naovis</h3><p class="meta">Software engineer</p><p class="meta">October 2025 to present</p><p class="meta">Python, FastAPI, React, PostgreSQL, Azure</p></div><div><p>Naovis is a software company in the enovetic AG group. It builds, modernizes and maintains software, with deep experience in finance, HR, pensions and e-commerce.</p><ul><li>I develop a business web platform, working across the frontend, backend and integrations.</li><li>I build new features, APIs, document processing and admin tools.</li><li>I also contribute to code quality, automated deployment and monitoring.</li></ul></div></div>
-<div class="row"><div><h3>Zepter Srbija</h3><p class="meta">Frontend developer</p><p class="meta">February to July 2025</p><p class="meta">Next.js, React, React Native</p></div><ul><li>Developed a mobile shop, a web shop and an admin dashboard for e-commerce.</li><li>Adapted all three applications to the requirements of each country.</li></ul></div>
-<div class="row"><div><h3>Positive Tech IT</h3><p class="meta">Software engineer</p><p class="meta">August 2021 to January 2025</p><p class="meta">React, React Native, Next.js, Node.js</p></div><ul><li>Binary DMS: faster folder loading, better accessibility and a refined interface.</li><li>AfterApp: faster maps, Supabase API integration and backend services in Docker.</li><li>Math Magic: an online course platform with user accounts, progress tracking and content management.</li><li>BarGame: a team quiz game for bars, with in-app photos and push notifications.</li></ul></div>
-</section>
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #0f1d29;
+          --ink: #e6eef3;
+          --soft: #9fb4c2;
+          --line: #2a4052;
+          --accent: #62c6cc;
+          --on: #0f1d29;
+          color-scheme: dark;
+        }
+      }
 
-<section id="education" data-page="home"><h2>Education</h2>
-<div class="row"><p class="meta">2018 to 2022</p><div><h3>BSc in Applied Computer Science</h3><p>Faculty of Technical Sciences, University of Novi Sad.</p></div></div>
-<div class="row"><p class="meta">High school</p><div><h3>Technical School “9. maj”</h3><p>Bačka Palanka, Serbia.</p></div></div>
-</section>
+      :root[data-theme="dark"] {
+        --bg: #0f1d29;
+        --ink: #e6eef3;
+        --soft: #9fb4c2;
+        --line: #2a4052;
+        --accent: #62c6cc;
+        --on: #0f1d29;
+        color-scheme: dark;
+      }
 
-<section id="brave" data-page="home"><h2>Brave Solutions</h2>
-<p class="intro">I founded Brave Solutions, a software development agency that provides programming services and is open to B2B collaboration.</p>
-<div class="row"><div><h3>Lofi Legal</h3><p class="meta">Next.js, NestJS, Supabase</p></div><p>Designed and built the core application: role-based access, contract customization, live preview and digital signatures, adapted to UAE legal requirements.</p></div>
-<div class="row"><div><h3>Best Branded Residences</h3><p class="meta">Next.js, Tailwind, Redux</p></div><p>Joined in the final two months to finish and refine a luxury apartment platform for the US market, with reservations, consultation booking and a blog.</p></div>
-</section>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-<section id="skills" data-page="home"><h2>Skills</h2>
-<div class="row"><h3>Frontend</h3><p>JavaScript, TypeScript, React, Next.js, React Native, Expo, Redux, Tailwind CSS, Material UI, SCSS</p></div>
-<div class="row"><h3>Backend and data</h3><p>Node.js, Express, NestJS, Python, FastAPI, PostgreSQL, MongoDB, Supabase</p></div>
-<div class="row"><h3>Cloud and tooling</h3><p>Docker, Kubernetes, Terraform, ArgoCD, Azure Blob Storage, CI/CD, Keycloak, Datadog, Jest</p></div>
-</section>
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
 
-<section id="blog" data-page="blog" hidden><h2>Blog</h2>
-<p class="empty">No blog posts published yet.</p>
-</section>
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          1.0625rem/1.6 "Source Sans 3",
+          system-ui,
+          sans-serif;
+      }
 
-<section id="contact" data-page="home"><h2>Work with me</h2>
-<p>Write to me at <a href="mailto:mirkovojinovicc@gmail.com">mirkovojinovicc@gmail.com</a>.</p>
-</section>
-<footer>Mirko Vojinović, Novi Sad, Serbia</footer>
-</div>
-<script>
-const sr={
-"Naovis is a software company in the enovetic AG group. It builds, modernizes and maintains software, with deep experience in finance, HR, pensions and e-commerce.":"Naovis je softverska kompanija iz grupacije enovetic AG. Razvija, modernizuje i održava softver, sa velikim iskustvom u finansijama, HR-u, penzijama i elektronskoj trgovini.",
-"I develop a business web platform, working across the frontend, backend and integrations.":"Razvijam poslovnu veb platformu i radim na frontendu, backendu i integracijama.",
-"I build new features, APIs, document processing and admin tools.":"Izrađujem nove funkcionalnosti, API-je, obradu dokumenata i administratorske alate.",
-"I also contribute to code quality, automated deployment and monitoring.":"Učestvujem i u unapređenju kvaliteta koda, automatizaciji deploymenta i monitoringu.",
-"Education":"Obrazovanje","High school":"Srednja škola","Technical School “9. maj”":"Tehnička škola „9. maj“","Bačka Palanka, Serbia.":"Bačka Palanka.",
-"Software engineer":"Softverski inženjer",
-"Frontend developer":"Frontend programer",
-"Developed a mobile shop, a web shop and an admin dashboard for e-commerce.":"Razvijao sam mobilnu prodavnicu, veb prodavnicu i administratorski panel za elektronsku trgovinu.",
-"Adapted all three applications to the requirements of each country.":"Prilagodio sam sve tri aplikacije zahtevima svake zemlje.",
-"Binary DMS: faster folder loading, better accessibility and a refined interface.":"Binary DMS: brže učitavanje foldera, bolja pristupačnost i doteran interfejs.",
-"AfterApp: faster maps, Supabase API integration and backend services in Docker.":"AfterApp: brže mape, integracija sa Supabase API-jem i backend servisi u Dockeru.",
-"Math Magic: an online course platform with user accounts, progress tracking and content management.":"Math Magic: platforma za onlajn kurseve sa korisničkim nalozima, praćenjem napretka i upravljanjem sadržajem.",
-"BarGame: a team quiz game for bars, with in-app photos and push notifications.":"BarGame: timski kviz za barove, sa fotografisanjem u aplikaciji i push obaveštenjima.",
-"I founded Brave Solutions, a software development agency that provides programming services and is open to B2B collaboration.":"Osnivač sam agencije Brave Solutions, koja pruža usluge programiranja i otvorena je za B2B saradnju.",
-"Designed and built the core application: role-based access, contract customization, live preview and digital signatures, adapted to UAE legal requirements.":"Projektovao sam i izradio osnovnu aplikaciju: pristup po ulogama, prilagođavanje ugovora, pregled uživo i digitalne potpise, u skladu sa propisima UAE.",
-"Joined in the final two months to finish and refine a luxury apartment platform for the US market, with reservations, consultation booking and a blog.":"Priključio sam se u poslednja dva meseca da dovršim i doradim platformu za luksuzne stanove za tržište SAD, sa rezervacijama, zakazivanjem konsultacija i blogom.",
-'<span class="hi">Hello, I’m</span>Mirko<br>Vojinović':'<span class="hi">Zdravo, ja sam</span>Mirko<br>Vojinović',
-"Work":"Projekti","Experience":"Iskustvo","Skills":"Veštine","Contact":"Kontakt",
-"I’m a software engineer in Novi Sad with 5+ years of experience building web and mobile apps, from the interface to the API and the deployment pipeline.":"Softverski inženjer iz Novog Sada sa više od 5 godina iskustva u izradi veb i mobilnih aplikacija, od interfejsa do API-ja i deployment procesa.",
-"Email me":"Pošaljite mejl",
-"October 2025 to present":"Od oktobra 2025.","February to July 2025":"Februar – jul 2025.","August 2021 to January 2025":"Avgust 2021 – januar 2025.","2025":"2025.","2018 to 2022":"2018–2022.",
-"BSc in Applied Computer Science":"Osnovne studije primenjenih računarskih nauka","Faculty of Technical Sciences, University of Novi Sad.":"Fakultet tehničkih nauka, Univerzitet u Novom Sadu.",
-"Backend and data":"Backend i baze podataka","Cloud and tooling":"Cloud i alati","Work with me":"Sarađujmo",
-"No blog posts published yet.":"Trenutno nema objavljenih blogova.",
-"Mirko Vojinović, Novi Sad, Serbia":"Mirko Vojinović, Novi Sad, Srbija"
-};
-const items=[...document.querySelectorAll('h1,nav a,.lead,.btn,.back,h2,h3,section p,section li,article p,footer')].map(el=>[el,el.innerHTML]);
-const contact=document.querySelector('#contact p'),mail=contact.querySelector('a').outerHTML;
-function setLang(l){
-  items.forEach(([el,en])=>el.innerHTML=l==='sr'&&sr[en]||en);
-  if(l==='sr')contact.innerHTML='Pišite mi na '+mail+'.';
-  document.documentElement.lang=l==='sr'?'sr-Latn':'en';
-  document.title='Mirko Vojinović, '+(l==='sr'?'softverski inženjer':'software engineer');
-  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
-}
-document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{setLang(b.dataset.lang);try{localStorage.setItem('lang',b.dataset.lang)}catch(e){}});
-let lang;try{lang=localStorage.getItem('lang')}catch(e){}
-setLang(lang||'sr');
-function route(){
-  const h=location.hash.slice(1),pages=[...document.querySelectorAll('[data-page]')];
-  const page=pages.some(el=>el.dataset.page===h)?h:'home';
-  pages.forEach(el=>el.hidden=el.dataset.page!==page);
-  const target=page==='home'&&h&&document.getElementById(h);
-  if(target)target.scrollIntoView();else window.scrollTo({top:0,behavior:'instant'});
-}
-addEventListener('hashchange',route);
-route();
-</script>
-</body>
+      .wrap {
+        max-width: 58rem;
+        margin: auto;
+        padding: 0 1.25rem;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+        line-height: 1.1;
+      }
+
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      nav {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: flex-end;
+        padding: 1.25rem 0;
+        flex-wrap: wrap;
+      }
+
+      header {
+        padding: 3rem 0 4rem;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 11vw, 6.5rem);
+        letter-spacing: -0.03em;
+      }
+
+      .lead {
+        font-size: 1.35rem;
+        max-width: 38rem;
+        margin: 1.5rem 0 2rem;
+      }
+
+      .btn {
+        display: inline-block;
+        background: var(--accent);
+        color: var(--on);
+        padding: 0.65rem 1.25rem;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-right: 1.25rem;
+      }
+
+      section {
+        border-top: 1px solid var(--line);
+        padding: 3rem 0;
+      }
+
+      h2 {
+        font-size: 1.9rem;
+        margin-bottom: 2rem;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 15rem 1fr;
+        gap: 0.5rem 2rem;
+        margin-bottom: 2rem;
+      }
+
+      .row:last-child {
+        margin-bottom: 0;
+      }
+
+      h3 {
+        font-size: 1.2rem;
+      }
+
+      .meta {
+        color: var(--soft);
+        font-size: 0.95rem;
+      }
+
+      #blog .row ~ .empty {
+        display: none;
+      }
+
+      nav {
+        position: sticky;
+        top: env(safe-area-inset-top, 0px);
+        z-index: 10;
+        background: var(--bg);
+        align-items: center;
+        column-gap: 1.25rem;
+        row-gap: 0.25rem;
+      }
+
+      .home {
+        display: flex;
+        margin-right: auto;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0 0 auto;
+        height: env(safe-area-inset-top, 0px);
+        z-index: 10;
+        background: var(--bg);
+      }
+
+      html {
+        scroll-padding-top: calc(
+          env(safe-area-inset-top, 0px) + 5.5rem
+        ) !important;
+      }
+
+      .hi {
+        display: block;
+        font-size: clamp(1.5rem, 4vw, 2.25rem);
+        letter-spacing: 0;
+        margin-bottom: 0.75rem;
+      }
+
+      ul {
+        padding-left: 1.15rem;
+      }
+
+      li {
+        margin-bottom: 0.35rem;
+      }
+
+      .intro {
+        max-width: 42rem;
+        margin-bottom: 2rem;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      .row a {
+        text-underline-offset: 4px;
+      }
+
+      .row a h3 {
+        color: var(--accent);
+      }
+
+      .row a + p {
+        margin-top: 0.5rem;
+      }
+
+      article {
+        border-top: 1px solid var(--line);
+        padding: 2rem 0 3rem;
+        max-width: 42rem;
+      }
+
+      article h2 {
+        margin: 1.5rem 0 0.25rem;
+        font-size: clamp(2rem, 6vw, 2.75rem);
+      }
+
+      article p {
+        margin-top: 1rem;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 2rem 0;
+        color: var(--soft);
+      }
+
+      .langs {
+        display: flex;
+        gap: 0.25rem;
+      }
+
+      .langs button {
+        font:
+          600 0.9rem "Source Sans 3",
+          system-ui,
+          sans-serif;
+        background: none;
+        color: var(--accent);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 0.1rem 0.5rem;
+        cursor: pointer;
+      }
+
+      .langs button[aria-pressed="true"] {
+        background: var(--accent);
+        color: var(--on);
+        border-color: var(--accent);
+      }
+
+      .langs button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      .photo {
+        float: right;
+        width: 14rem;
+        height: auto;
+        border-radius: 50%;
+        margin: 0 0 1rem 1.5rem;
+      }
+
+      @media (max-width: 40rem) {
+        .photo {
+          float: none;
+          display: block;
+          width: 10rem;
+          margin: 0 0 1.5rem;
+        }
+
+        .row {
+          grid-template-columns: 1fr;
+        }
+
+        header {
+          padding-top: 1.5rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      .menu {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 1.25rem;
+      }
+
+      .burger {
+        display: none;
+        background: none;
+        border: 0;
+        color: var(--accent);
+        cursor: pointer;
+        padding: 0.25rem;
+      }
+
+      .burger:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      @media (max-width: 46rem) {
+        .burger {
+          display: flex;
+        }
+
+        .menu {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 1rem;
+          background: var(--bg);
+          border-bottom: 1px solid var(--line);
+          padding: 0.5rem 0 1.25rem;
+          max-height: calc(100vh - 6rem);
+          overflow-y: auto;
+        }
+
+        nav.open .menu {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <nav>
+        <a
+          class="home"
+          href="#top"
+          aria-label="Početna / Home"
+          title="Početna / Home"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5" />
+          </svg>
+        </a>
+        <button
+          type="button"
+          class="burger"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Meni / Menu"
+        >
+          <svg
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <div class="menu" id="menu">
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#brave">Brave Solutions</a>
+          <a href="#skills">Skills</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+          <span class="langs" role="group" aria-label="Language / Jezik">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="sr" aria-pressed="false">
+              RS
+            </button>
+          </span>
+        </div>
+      </nav>
+      <header data-page="home">
+        <img
+          class="photo"
+          src="photo.jpg"
+          alt="Mirko Vojinović"
+          width="400"
+          height="400"
+        />
+        <h1>
+          <span class="hi">Hello, I’m</span>
+          Mirko<br />Vojinović
+        </h1>
+        <p class="lead">
+          I’m a software engineer in Novi Sad with 5+ years of experience
+          building web and mobile apps, from the interface to the API and the
+          deployment pipeline.
+        </p>
+        <a class="btn" href="mailto:mirkovojinovicc@gmail.com">Email me</a>
+        <a
+          href="https://www.linkedin.com/in/mirko-vojinovic"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+      </header>
+      <section id="experience" data-page="home">
+        <h2>Experience</h2>
+        <div class="row">
+          <div>
+            <h3>Naovis</h3>
+            <p class="meta">Software engineer</p>
+            <p class="meta">October 2025 to present</p>
+            <p class="meta">Python, FastAPI, React, PostgreSQL, Azure</p>
+          </div>
+          <div>
+            <p>
+              Naovis is a software company in the enovetic AG group. It builds,
+              modernizes and maintains software, with deep experience in
+              finance, HR, pensions and e-commerce.
+            </p>
+            <ul>
+              <li>
+                I develop a business web platform, working across the frontend,
+                backend and integrations.
+              </li>
+              <li>
+                I build new features, APIs, document processing and admin tools.
+              </li>
+              <li>
+                I also contribute to code quality, automated deployment and
+                monitoring.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <h3>Zepter Srbija</h3>
+            <p class="meta">Frontend developer</p>
+            <p class="meta">February to July 2025</p>
+            <p class="meta">Next.js, React, React Native</p>
+          </div>
+          <ul>
+            <li>
+              Developed a mobile shop, a web shop and an admin dashboard for
+              e-commerce.
+            </li>
+            <li>
+              Adapted all three applications to the requirements of each
+              country.
+            </li>
+          </ul>
+        </div>
+        <div class="row">
+          <div>
+            <h3>Positive Tech IT</h3>
+            <p class="meta">Software engineer</p>
+            <p class="meta">August 2021 to January 2025</p>
+            <p class="meta">React, React Native, Next.js, Node.js</p>
+          </div>
+          <ul>
+            <li>
+              Binary DMS: faster folder loading, better accessibility and a
+              refined interface.
+            </li>
+            <li>
+              AfterApp: faster maps, Supabase API integration and backend
+              services in Docker.
+            </li>
+            <li>
+              Math Magic: an online course platform with user accounts, progress
+              tracking and content management.
+            </li>
+            <li>
+              BarGame: a team quiz game for bars, with in-app photos and push
+              notifications.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="education" data-page="home">
+        <h2>Education</h2>
+        <div class="row">
+          <p class="meta">2018 to 2022</p>
+          <div>
+            <h3>BSc in Applied Computer Science</h3>
+            <p>Faculty of Technical Sciences, University of Novi Sad.</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="meta">High school</p>
+          <div>
+            <h3>Technical School “9. maj”</h3>
+            <p>Bačka Palanka, Serbia.</p>
+          </div>
+        </div>
+      </section>
+      <section id="brave" data-page="home">
+        <h2>Brave Solutions</h2>
+        <p class="intro">
+          I founded Brave Solutions, a software development agency that provides
+          programming services and is open to B2B collaboration.
+        </p>
+        <div class="row">
+          <div>
+            <h3>Lofi Legal</h3>
+            <p class="meta">Next.js, NestJS, Supabase</p>
+          </div>
+          <p>
+            Designed and built the core application: role-based access, contract
+            customization, live preview and digital signatures, adapted to UAE
+            legal requirements.
+          </p>
+        </div>
+        <div class="row">
+          <div>
+            <h3>Best Branded Residences</h3>
+            <p class="meta">Next.js, Tailwind, Redux</p>
+          </div>
+          <p>
+            Joined in the final two months to finish and refine a luxury
+            apartment platform for the US market, with reservations,
+            consultation booking and a blog.
+          </p>
+        </div>
+      </section>
+      <section id="skills" data-page="home">
+        <h2>Skills</h2>
+        <div class="row">
+          <h3>Frontend</h3>
+          <p>
+            JavaScript, TypeScript, React, Next.js, React Native, Expo, Redux,
+            Tailwind CSS, Material UI, SCSS
+          </p>
+        </div>
+        <div class="row">
+          <h3>Backend and data</h3>
+          <p>
+            Node.js, Express, NestJS, Python, FastAPI, PostgreSQL, MongoDB,
+            Supabase
+          </p>
+        </div>
+        <div class="row">
+          <h3>Cloud and tooling</h3>
+          <p>
+            Docker, Kubernetes, Terraform, ArgoCD, Azure Blob Storage, CI/CD,
+            Keycloak, Datadog, Jest
+          </p>
+        </div>
+      </section>
+      <section id="blog" data-page="blog" hidden>
+        <h2>Blog</h2>
+        <p class="empty">No blog posts published yet.</p>
+      </section>
+      <section id="contact" data-page="home">
+        <h2>Work with me</h2>
+        <p>
+          Write to me at
+          <a href="mailto:mirkovojinovicc@gmail.com"
+            >mirkovojinovicc@gmail.com</a
+          >
+          .
+        </p>
+      </section>
+      <footer>Mirko Vojinović, Novi Sad, Serbia</footer>
+    </div>
+    <script>
+      const sr = {
+        "Naovis is a software company in the enovetic AG group. It builds, modernizes and maintains software, with deep experience in finance, HR, pensions and e-commerce.":
+          "Naovis je softverska kompanija iz grupacije enovetic AG. Razvija, modernizuje i održava softver, sa velikim iskustvom u finansijama, HR-u, penzijama i elektronskoj trgovini.",
+        "I develop a business web platform, working across the frontend, backend and integrations.":
+          "Razvijam poslovnu veb platformu i radim na frontendu, backendu i integracijama.",
+        "I build new features, APIs, document processing and admin tools.":
+          "Izrađujem nove funkcionalnosti, API-je, obradu dokumenata i administratorske alate.",
+        "I also contribute to code quality, automated deployment and monitoring.":
+          "Učestvujem i u unapređenju kvaliteta koda, automatizaciji deploymenta i monitoringu.",
+        Education: "Obrazovanje",
+        "High school": "Srednja škola",
+        "Technical School “9. maj”": "Tehnička škola „9. maj“",
+        "Bačka Palanka, Serbia.": "Bačka Palanka.",
+        "Software engineer": "Softverski inženjer",
+        "Frontend developer": "Frontend programer",
+        "Developed a mobile shop, a web shop and an admin dashboard for e-commerce.":
+          "Razvijao sam mobilnu prodavnicu, veb prodavnicu i administratorski panel za elektronsku trgovinu.",
+        "Adapted all three applications to the requirements of each country.":
+          "Prilagodio sam sve tri aplikacije zahtevima svake zemlje.",
+        "Binary DMS: faster folder loading, better accessibility and a refined interface.":
+          "Binary DMS: brže učitavanje foldera, bolja pristupačnost i doteran interfejs.",
+        "AfterApp: faster maps, Supabase API integration and backend services in Docker.":
+          "AfterApp: brže mape, integracija sa Supabase API-jem i backend servisi u Dockeru.",
+        "Math Magic: an online course platform with user accounts, progress tracking and content management.":
+          "Math Magic: platforma za onlajn kurseve sa korisničkim nalozima, praćenjem napretka i upravljanjem sadržajem.",
+        "BarGame: a team quiz game for bars, with in-app photos and push notifications.":
+          "BarGame: timski kviz za barove, sa fotografisanjem u aplikaciji i push obaveštenjima.",
+        "I founded Brave Solutions, a software development agency that provides programming services and is open to B2B collaboration.":
+          "Osnivač sam agencije Brave Solutions, koja pruža usluge programiranja i otvorena je za B2B saradnju.",
+        "Designed and built the core application: role-based access, contract customization, live preview and digital signatures, adapted to UAE legal requirements.":
+          "Projektovao sam i izradio osnovnu aplikaciju: pristup po ulogama, prilagođavanje ugovora, pregled uživo i digitalne potpise, u skladu sa propisima UAE.",
+        "Joined in the final two months to finish and refine a luxury apartment platform for the US market, with reservations, consultation booking and a blog.":
+          "Priključio sam se u poslednja dva meseca da dovršim i doradim platformu za luksuzne stanove za tržište SAD, sa rezervacijama, zakazivanjem konsultacija i blogom.",
+        '<span class="hi">Hello, I’m</span>Mirko<br>Vojinović':
+          '<span class="hi">Zdravo, ja sam</span>Mirko<br>Vojinović',
+        Work: "Projekti",
+        Experience: "Iskustvo",
+        Skills: "Veštine",
+        Contact: "Kontakt",
+        "I’m a software engineer in Novi Sad with 5+ years of experience building web and mobile apps, from the interface to the API and the deployment pipeline.":
+          "Softverski inženjer iz Novog Sada sa više od 5 godina iskustva u izradi veb i mobilnih aplikacija, od interfejsa do API-ja i deployment procesa.",
+        "Email me": "Pošaljite mejl",
+        "October 2025 to present": "Od oktobra 2025.",
+        "February to July 2025": "Februar – jul 2025.",
+        "August 2021 to January 2025": "Avgust 2021 – januar 2025.",
+        2025: "2025.",
+        "2018 to 2022": "2018–2022.",
+        "BSc in Applied Computer Science":
+          "Osnovne studije primenjenih računarskih nauka",
+        "Faculty of Technical Sciences, University of Novi Sad.":
+          "Fakultet tehničkih nauka, Univerzitet u Novom Sadu.",
+        "Backend and data": "Backend i baze podataka",
+        "Cloud and tooling": "Cloud i alati",
+        "Work with me": "Sarađujmo",
+        "No blog posts published yet.": "Trenutno nema objavljenih blogova.",
+        "Mirko Vojinović, Novi Sad, Serbia":
+          "Mirko Vojinović, Novi Sad, Srbija",
+      };
+      const items = [
+        ...document.querySelectorAll(
+          "h1,nav a,.lead,.btn,.back,h2,h3,section p,section li,article p,footer",
+        ),
+      ].map((el) => [el, el.innerHTML]);
+      const contact = document.querySelector("#contact p"),
+        mail = contact.querySelector("a").outerHTML;
+      function setLang(l) {
+        items.forEach(
+          ([el, en]) => (el.innerHTML = (l === "sr" && sr[en]) || en),
+        );
+        if (l === "sr") contact.innerHTML = "Pišite mi na " + mail + ".";
+        document.documentElement.lang = l === "sr" ? "sr-Latn" : "en";
+        document.title =
+          "Mirko Vojinović, " +
+          (l === "sr" ? "softverski inženjer" : "software engineer");
+        document
+          .querySelectorAll("[data-lang]")
+          .forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === l));
+      }
+      document.querySelectorAll("[data-lang]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            setLang(b.dataset.lang);
+            try {
+              localStorage.setItem("lang", b.dataset.lang);
+            } catch (e) {}
+          }),
+      );
+      let lang;
+      try {
+        lang = localStorage.getItem("lang");
+      } catch (e) {}
+      setLang(lang || "sr");
+      function route() {
+        const h = location.hash.slice(1),
+          pages = [...document.querySelectorAll("[data-page]")];
+        const page = pages.some((el) => el.dataset.page === h) ? h : "home";
+        pages.forEach((el) => (el.hidden = el.dataset.page !== page));
+        const target = page === "home" && h && document.getElementById(h);
+        if (target) target.scrollIntoView();
+        else
+          window.scrollTo({
+            top: 0,
+            behavior: "instant",
+          });
+      }
+      addEventListener("hashchange", route);
+      route();
+      const nav = document.querySelector("nav"),
+        burger = nav.querySelector(".burger");
+      function menu(open) {
+        nav.classList.toggle("open", open);
+        burger.setAttribute("aria-expanded", open);
+      }
+      burger.onclick = () => menu(!nav.classList.contains("open"));
+      nav.addEventListener("click", (e) => {
+        if (e.target.closest("a")) menu(false);
+      });
+      addEventListener("keydown", (e) => {
+        if (e.key === "Escape") menu(false);
+      });
+    </script>
+  </body>
 </html>
+`
