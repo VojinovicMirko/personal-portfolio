@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kako ostati relevantan softverski inženjer u budućnosti?</title>
+<meta name="description" content="Šta je AI promenio u softverskom inženjerstvu i kako da se prilagodimo.">
+<link rel="canonical" href="https://mirkovojinovic.rs/blog/relevantan-inzenjer/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kako ostati relevantan softverski inženjer u budućnosti?">
+<meta property="og:description" content="Šta je AI promenio u softverskom inženjerstvu i kako da se prilagodimo.">
+<meta property="og:url" content="https://mirkovojinovic.rs/blog/relevantan-inzenjer/">
+<meta property="og:image" content="https://mirkovojinovic.rs/blog/relevantan-inzenjer/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="author" content="Mirko Vojinović">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--ink:#12283a;--soft:#4d6374;--line:#cbd7df;--accent:#0b6e78;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1d29;--ink:#e6eef3;--soft:#9fb4c2;--line:#2a4052;--accent:#62c6cc;--on:#0f1d29;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1d29;--ink:#e6eef3;--soft:#9fb4c2;--line:#2a4052;--accent:#62c6cc;--on:#0f1d29;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:58rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;gap:1.5rem;justify-content:flex-end;padding:1.25rem 0;flex-wrap:wrap}
+header{padding:3rem 0 4rem}
+h1{font-size:clamp(3rem,11vw,6.5rem);letter-spacing:-.03em}
+.lead{font-size:1.35rem;max-width:38rem;margin:1.5rem 0 2rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:.65rem 1.25rem;border-radius:6px;text-decoration:none;font-weight:600;margin-right:1.25rem}
+section{border-top:1px solid var(--line);padding:3rem 0}
+h2{font-size:1.9rem;margin-bottom:2rem}
+.row{display:grid;grid-template-columns:15rem 1fr;gap:.5rem 2rem;margin-bottom:2rem}
+.row:last-child{margin-bottom:0}
+h3{font-size:1.2rem}
+.meta{color:var(--soft);font-size:.95rem}
+#blog .row~.empty{display:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);align-items:center;column-gap:1.25rem;row-gap:.25rem}
+.home{display:flex;margin-right:auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 5.5rem)!important}
+.hi{display:block;font-size:clamp(1.5rem,4vw,2.25rem);letter-spacing:0;margin-bottom:.75rem}
+ul{padding-left:1.15rem}
+li{margin-bottom:.35rem}
+.intro{max-width:42rem;margin-bottom:2rem}
+[hidden]{display:none!important}
+.row a{text-underline-offset:4px}
+.row a h3{color:var(--accent)}
+.row a+p{margin-top:.5rem}
+article{border-top:1px solid var(--line);padding:2rem 0 3rem;max-width:42rem}
+article h2{margin:1.5rem 0 .25rem;font-size:clamp(2rem,6vw,2.75rem)}
+article p{margin-top:1rem}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--soft)}
+.langs{display:flex;gap:.25rem}
+.langs button{font:600 .9rem "Source Sans 3",system-ui,sans-serif;background:none;color:var(--accent);border:1px solid var(--line);border-radius:4px;padding:.1rem .5rem;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.langs button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.photo{float:right;width:14rem;height:auto;border-radius:50%;margin:0 0 1rem 1.5rem}
+@media (max-width:40rem){.photo{float:none;display:block;width:10rem;margin:0 0 1.5rem}.row{grid-template-columns:1fr}header{padding-top:1.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.menu{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:1.25rem}
+.burger{display:none;background:none;border:0;color:var(--accent);cursor:pointer;padding:.25rem}
+.burger:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:46rem){
+.burger{display:flex}
+.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:1rem;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 0 1.25rem;max-height:calc(100vh - 6rem);overflow-y:auto}
+nav.open .menu{display:flex}
+}
+html[lang="en"] [data-l="sr"],html[lang="sr-Latn"] [data-l="en"]{display:none}
+#blog .post~.empty{display:none}
+#blog .post{max-width:42rem}
+.post a{text-underline-offset:4px}
+.post h3{margin-bottom:.5rem;color:var(--accent)}
+article h3{margin-top:2rem;font-size:1.35rem}
+.up{display:none;position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:11;width:3rem;height:3rem;border-radius:50%;border:0;background:var(--accent);color:var(--on);align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer}
+@media (max-width:46rem){.up.show{display:flex}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="home" href="../../">← Mirko Vojinović</a><span class="langs" role="group" aria-label="Language / Jezik"><button type="button" data-lang="en">EN</button><button type="button" data-lang="sr">RS</button></span></nav>
+<article>
+<div data-l="sr"><a class="back" href="../../#blog">Svi tekstovi</a><h2>Kako ostati relevantan softverski inženjer u budućnosti?</h2>
+<p>Ubrzani razvoj modela veštačke inteligencije doveo je do velikih promena u oblasti softverskog inženjerstva. Promišljanje svakog stručnjaka i pojedinca, kao i priključivanje ovom živom procesu neophodni su zarad najboljih mogućih rezultata i perspektivne budućnosti. Ovaj tekst moj je mali doprinos tome. U narednih nekoliko pasusa iz svog ugla sagledao sam trenutnu situaciju i pokušao da definišem naredne korake.</p>
+<h3>Šta nam je donela 2026. godina?</h3>
+<p>Vodeće tehnološke kompanije i pojedinci svakog dana impresionirali su javnost rezultatima koje su modeli veštačke inteligencije proizvodili. U prilog tome govori činjenica da je gotovo svaka kompanija, firma ili grupa stručnjaka počela da ih koristi. Često sam se pitao kako je moguće da se samo odjednom desila ova ekspanzija. Tokom školovanja imao sam priliku da se bavim mašinskim učenjem i razvojem AI rešenja, ali nisam mogao ni da zamislim da će nam se tehnološka revolucija sada i na ovaj način desiti. Shvatio sam da mi je falila širina i dubina promišljanja, kada je AI u pitanju. Tek skoro sam saznao da je u prošlom veku postojala višegodišnja "AI zima". To je period u kom su praktično sva istraživanja i ulaganja u ovu oblast obustavljena. Pored ove istorijske činjenice, postoje još mnoge epohe i bitni momenti koji dokazuju da su današnji rezultati deo dugogodišnjeg mukotrpnog rada matematičara, informatičara, fizičara i drugih. Mogli smo da vidimo da se svi svetski lideri utrkuju da ugoste i saslušaju šta imaju da kažu izvršni direktori tehnoloških kompanija. Glavni resurs i strateški cilj vodećih zemalja, pored nuklearne, postala je digitalna infrastruktura.</p>
+<h3>Koje posledice smo pretrpeli?</h3>
+<p>Posao softverskog inženjera do pre samo par meseci uglavnom se svodio na pisanje softverskog koda. Danas tokom rada na poslu, osim u nekim slučajevima, to skoro više da niko i ne radi. Ne radi zato što su modeli toliko napredni, da je njihova brzina i kvalitet daleko nadmašio prosečnog inženjera. Posebna prednost uviđa se u repetitivnim zadacima, CRUD operacijama i slično. Posledica ovoga je bilo masovno otpuštanje, prvenstveno u vodećim svetskim kompanijama. Nažalost, mnogi kvalitetni ljudi ostali su bez posla. U akademskom svetu, mnogi univerziteti na IT/inženjerskim smerovima nisu uspeli da ispune upisne kvote. Kapitalistički svet u kojem živimo izračunao je da je za profit kompanije bolje da svoje resurse usmeri na modele, a ne ljude. Jasniju sliku i rezultate imaćemo u vremenu ispred nas. Vredi napomenuti da trend otpuštanja nije bio linearan tokom cele godine. Videli smo u prethodnih par nedelja da su određene kompanije počele da vraćaju ljude. Ovakva dinamika nam govori samo jedno: 2026. godina je donela novu industrijsku revoluciju. Svaka revolucija dovodi do turbulencija i nestabilnosti, pa tako i ova.</p>
+<h3>Koje su prednosti ovih promena?</h3>
+<p>Želim da verujem da ih ima mnogo. Dobar deo njih sam osetio i na sopstvenom karijernom putu. Danas, brže nego ikada možemo da prezentujemo prototip krajnjem korisniku, od njega dobijemo povratnu informaciju i u skladu sa tim nastavimo dalji razvoj. Nije više potrebno nekoliko meseci za razvoj MVP-a, koji neretko može da dovede do neuspeha. Razočaranje u neuspeh nije nužno loše, nauči te mnogo, ali je uvek bolje da novo znanje ide sa uspehom. Specifikacija i suštinsko razumevanje biznis aspekta sada je svima postalo prioritet. Kvalitet softvera meri se na osnovu dobro definisanih zahteva. Zahteve danas koristimo za orkestraciju agenata. Oni uz naš nadzor proizvode softverski kod. Lestvica apstrakcije se sada podigla. Mnogo više vremena nam ostaje za dobro planiranje arhitekture, što je jako značajno. Bez stabilnih temelja nema ni stabilnog softvera. Rekao bih da je danas mnogo brži prelazak između različitih tehnologija. Nekada smo sate morali provoditi izučavajući detalje određenih jezika i koncepata radnih okruženja (frameworks), međutim apstrakcija na kojoj danas razvijamo rešenja nam pomaže da se više posvetimo arhitekturi i generalnim konceptima, dok se tehničke stvari rešavaju pomoću agenata.</p>
+<h3>Šta nas čeka u budućnosti? Kako da se prilagodimo stalnim promenama?</h3>
+<p>Prvo pitanje je verovatno ono od "milion dolara". Nisam siguran da bilo ko može da odgovori, pa čak ni ljudi koji dominantno utiču na dalji razvoj tehnologije. Zato ne treba mnogo da se opterećujemo. Potrebno je da radimo sve ono što je u našoj moći, maksimalno posvećeno i odgovorno. Inženjeri su ljudi sa širokim spektrom osobina. Istakao bih onu najvažniju: sposobnost stalnog prilagođavanja novonastalim situacijama. Kritičko promišljanje i otvoren um su sada potrebniji nego ikada. Tehnologija se menja svakodnevno i fizički nije moguće sve ispratiti. To neke ljude često dovodi do zabrinutosti i neizvesnosti. Zato mislim da je dovoljno pratiti promene na svom i sličnim projektima. Kada je reč o tehničkim stvarima, mislim da je važno da sada učimo, širimo ili utvrđujemo znanja iz arhitekture, algoritama i struktura podataka. Jezike i radna okruženja vidim kao manji prioritet u odnosu na prethodno navedeno. Mislim da su i oni važni još uvek, ali ne toliko kao klasični inženjerski pristupi i "problemi". Inicijativa je takođe jako važna. Bez obzira na nivo iskustva i znanja, potrebno je predlagati, pitati i gurati sebe i ljude oko sebe napred.</p>
+<h3>Poruka studentima koji tek treba da se zaposle</h3>
+<p>Ne brinite. Zaista to mislim. Slažem se da je danas situacija "lošija" nego ikada u našem poslu, ali to ne znači da ga neće biti. Ako si marljiv, zanimaju te stvari, ne bojiš se da pitaš, tražiš povratnu informaciju, nemaš razloga da brineš. Industrija je trenutno u tranzicionoj fazi. Vrata kompanija koja su nekada široko bila otvorena za mlade ljude su sada samo odškrinuta. Odškrinuta su jer se unutar prostorije stabilizuju i to neće trajati još dugo. Ja da sam danas diplomirao, pokucao bih na vrata svim firmama iz svoje okoline, pa čak i šire. Slao bih mejlove regruterima direktno. Tražio bih inženjere koje poznajem i preko njih pokušavao da dođem do razgovora. Prosto govoreći, morate izaći iz komfora. Što pre to uradite, brže ćete se priključiti industriji. I najvažnije, ne klonite duhom. Nema tu mnogo mudrovanja, glava gore, samo napred hrabro!</p>
+</div>
+<div data-l="en"><a class="back" href="../../#blog">All posts</a><h2>How to stay a relevant software engineer in the future?</h2>
+<p>The rapid development of AI models has brought major changes to software engineering. Every expert and individual needs to reflect on this and join this living process, for the best possible results and a promising future. This text is my small contribution. In the next few paragraphs I look at the current situation from my point of view and try to define the next steps.</p>
+<h3>What did 2026 bring us?</h3>
+<p>Every day, leading tech companies and individuals impressed the public with the results AI models were producing. Almost every company, firm or group of experts has started using them. I often asked myself how this expansion could happen so suddenly. During my studies I had the chance to work with machine learning and AI solutions, but I could not have imagined that a technological revolution would happen now, and in this way. I realized I had lacked breadth and depth in thinking about AI. Only recently did I learn that last century there was an "AI winter" lasting several years. It was a period in which practically all research and investment in the field stopped. Besides this historical fact, many other eras and important moments show that today's results are part of long, painstaking work by mathematicians, computer scientists, physicists and others. We saw world leaders competing to host technology CEOs and hear what they had to say. Alongside nuclear infrastructure, digital infrastructure has become the main resource and strategic goal of leading countries.</p>
+<h3>What consequences have we suffered?</h3>
+<p>Until just a few months ago, a software engineer's job mostly came down to writing code. Today, apart from some cases, almost nobody does that at work anymore, because models are so advanced that their speed and quality far surpass the average engineer. The advantage is especially visible in repetitive tasks, CRUD operations and the like. The result was mass layoffs, primarily in the world's leading companies. Unfortunately, many good people lost their jobs. In academia, many universities failed to fill their enrollment quotas for IT and engineering programs. The capitalist world we live in has calculated that for company profit it is better to direct resources to models rather than people. We will get a clearer picture in the time ahead. It is worth noting that the layoff trend was not linear throughout the year. In the past few weeks we have seen certain companies start bringing people back. These dynamics tell us one thing: 2026 brought a new industrial revolution. Every revolution causes turbulence and instability, and so does this one.</p>
+<h3>What are the advantages of these changes?</h3>
+<p>I want to believe there are many. I have felt a good part of them in my own career. Today we can show a prototype to the end user faster than ever, get feedback and continue development accordingly. We no longer need several months to build an MVP, which could often end in failure. Disappointment over failure is not necessarily bad, it teaches you a lot, but it is always better when new knowledge comes with success. Specification and a real understanding of the business side have now become everyone's priority. Software quality is measured against well-defined requirements. Today we use requirements to orchestrate agents, which produce code under our supervision. The level of abstraction has risen. We have much more time for good architecture planning, which is very important. Without stable foundations there is no stable software. I would say that moving between technologies is much faster today. We used to spend hours studying the details of particular languages and framework concepts, but the level of abstraction we now build on helps us focus more on architecture and general concepts, while the technical details are handled with agents.</p>
+<h3>What awaits us in the future? How do we adapt to constant change?</h3>
+<p>The first is probably the "million dollar" question. I am not sure anyone can answer it, not even the people who most influence where the technology goes. So we should not worry about it too much. We need to do everything within our power, with full commitment and responsibility. Engineers have a wide range of qualities. I would single out the most important one: the ability to keep adapting to new situations. Critical thinking and an open mind are needed now more than ever. Technology changes daily and it is physically impossible to follow everything. That often leaves some people worried and uncertain. So I think it is enough to follow the changes in your own and similar projects. As for technical matters, I think it is important now to learn, broaden or strengthen our knowledge of architecture, algorithms and data structures. I see languages and frameworks as a lower priority than these. I think they still matter, but not as much as classic engineering approaches and "problems". Initiative is also very important. Whatever your level of experience and knowledge, you need to make suggestions, ask questions and push yourself and the people around you forward.</p>
+<h3>A message to students who are yet to find a job</h3>
+<p>Don't worry. I really mean it. I agree that the situation in our line of work is "worse" today than ever, but that doesn't mean there will be no work. If you are diligent, interested in these things, not afraid to ask and you look for feedback, you have no reason to worry. The industry is in a transition phase. The doors of companies that used to be wide open to young people are now only ajar. They are ajar because things inside the room are settling down, and that won't last much longer. If I had graduated today, I would knock on the door of every company around me, and even further. I would email recruiters directly. I would look for engineers I know and try to get to an interview through them. Simply put, you have to leave your comfort zone. The sooner you do it, the faster you will join the industry. And most importantly, don't lose heart. There's no great philosophy to it: chin up, keep going and be brave!</p>
+</div>
+</article>
+</div>
+<button type="button" class="up" aria-label="Na vrh / Back to top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+const buttons=document.querySelectorAll('[data-lang]');
+function setLang(l){document.documentElement.lang=l==='sr'?'sr-Latn':'en';buttons.forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));}
+buttons.forEach(b=>b.onclick=()=>{setLang(b.dataset.lang);try{localStorage.setItem('lang',b.dataset.lang)}catch(e){}});
+let l;try{l=localStorage.getItem('lang')}catch(e){}
+setLang(l||'sr');
+const up=document.querySelector('.up');
+addEventListener('scroll',()=>up.classList.toggle('show',scrollY>400),{passive:true});
+up.onclick=()=>scrollTo({top:0});
+</script>
+</body>
+</html>

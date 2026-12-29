@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mirko Vojinović, software engineer</title>
-<meta name="description" content="Mirko Vojinović, softverski inženjer iz Novog Sada. Iskustvo, obrazovanje, Brave Solutions i kontakt.">
+<meta name="description" content="Mirko Vojinović, softverski inženjer iz Novog Sada. Iskustvo, obrazovanje, Brave Solutions, blog i kontakt.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f3f6f8;--ink:#12283a;--soft:#4d6374;--line:#cbd7df;--accent:#0b6e78;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
@@ -60,6 +60,14 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--soft)}
 .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:1rem;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 0 1.25rem;max-height:calc(100vh - 6rem);overflow-y:auto}
 nav.open .menu{display:flex}
 }
+html[lang="en"] [data-l="sr"],html[lang="sr-Latn"] [data-l="en"]{display:none}
+#blog .post~.empty{display:none}
+#blog .post{max-width:42rem}
+.post a{text-underline-offset:4px}
+.post h3{margin-bottom:.5rem;color:var(--accent)}
+article h3{margin-top:2rem;font-size:1.35rem}
+.up{display:none;position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:11;width:3rem;height:3rem;border-radius:50%;border:0;background:var(--accent);color:var(--on);align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer}
+@media (max-width:46rem){.up.show{display:flex}}
 </style>
 </head>
 <body>
@@ -96,6 +104,10 @@ nav.open .menu{display:flex}
 </section>
 
 <section id="blog" data-page="blog" hidden><h2>Blog</h2>
+<div class="post">
+<div data-l="sr"><a href="blog/relevantan-inzenjer/"><h3>Kako ostati relevantan softverski inženjer u budućnosti?</h3></a><p>Ubrzani razvoj modela veštačke inteligencije doveo je do velikih promena u oblasti softverskog inženjerstva. Promišljanje svakog stručnjaka i pojedinca, kao i priključivanje ovom živom procesu neophodni su zarad najboljih mogućih rezultata i perspektivne budućnosti. Ovaj tekst moj je mali doprinos tome. U narednih nekoliko pasusa iz svog ugla sagledao sam trenutnu situaciju i pokušao da definišem naredne korake.</p></div>
+<div data-l="en"><a href="blog/relevantan-inzenjer/"><h3>How to stay a relevant software engineer in the future?</h3></a><p>The rapid development of AI models has brought major changes to software engineering. Every expert and individual needs to reflect on this and join this living process, for the best possible results and a promising future. This text is my small contribution. In the next few paragraphs I look at the current situation from my point of view and try to define the next steps.</p></div>
+</div>
 <p class="empty">No blog posts published yet.</p>
 </section>
 
@@ -104,6 +116,7 @@ nav.open .menu{display:flex}
 </section>
 <footer>Mirko Vojinović, Novi Sad, Serbia</footer>
 </div>
+<button type="button" class="up" aria-label="Na vrh / Back to top"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>
 const sr={
 "Naovis is a software company in the enovetic AG group. It builds, modernizes and maintains software, with deep experience in finance, HR, pensions and e-commerce.":"Naovis je softverska kompanija iz grupacije enovetic AG. Razvija, modernizuje i održava softver, sa velikim iskustvom u finansijama, HR-u, penzijama i elektronskoj trgovini.",
@@ -159,6 +172,11 @@ function menu(open){nav.classList.toggle('open',open);burger.setAttribute('aria-
 burger.onclick=()=>menu(!nav.classList.contains('open'));
 nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false);});
 addEventListener('keydown',e=>{if(e.key==='Escape')menu(false);});
+const up=document.querySelector('.up');
+const showUp=()=>up.classList.toggle('show',scrollY>400);
+addEventListener('scroll',showUp,{passive:true});
+up.onclick=()=>scrollTo({top:0});
+showUp();
 </script>
 </body>
 </html>
